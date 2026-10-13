@@ -1,0 +1,1 @@
+Let's work through [Logical Operators](https://education.launchcode.org/lchs/chapters/booleans-and-conditionals/logical-operators.html#logical-operators) together.

@@ -1,0 +1,1 @@
+Let's work through [6.2: for Loops](https://education.launchcode.org/lchs/chapters/loops/for-loops.html#for-loops) together.

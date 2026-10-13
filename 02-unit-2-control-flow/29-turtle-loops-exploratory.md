@@ -1,0 +1,1 @@
+Check out [Turtle Loops](https://education.launchcode.org/lchs/chapters/loops/project.html#project-turtle-loops) in the textbook for some fun.
