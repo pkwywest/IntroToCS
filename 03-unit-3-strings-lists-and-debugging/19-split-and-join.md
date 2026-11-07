@@ -1,0 +1,2 @@
+<h1>8.8. <code class="docutils literal notranslate"><span class="pre">split</span></code> and <code class="docutils literal notranslate"><span class="pre">join</span></code><a class="headerlink" href="https://education.launchcode.org/lchs/chapters/lists/split-and-join.html#split-and-join" title="Permalink to this headline">¶</a></h1>
+Let's go through [Section 8.8](https://education.launchcode.org/lchs/chapters/lists/split-and-join.html#split-and-join) as a class.
